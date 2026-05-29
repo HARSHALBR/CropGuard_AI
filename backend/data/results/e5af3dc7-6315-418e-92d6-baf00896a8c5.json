@@ -1,0 +1,212 @@
+{
+  "scan_id": "e5af3dc7-6315-418e-92d6-baf00896a8c5",
+  "status": "complete",
+  "processing_time_ms": 9743,
+  "location": "18.493440231722055,74.0193697394681|Haveli, Maharashtra",
+  "results": [
+    {
+      "image_id": "f4fae087",
+      "original_filename": "221.png",
+      "detection": {
+        "label": "Diseased",
+        "disease_type": "Powdery Mildew",
+        "confidence": 0.64,
+        "severity": "Low",
+        "infection_ratio": 0.1,
+        "infected_zones": 1,
+        "vegetation_index": 0.115,
+        "vegetation_indices": {
+          "vndvi": -0.0339,
+          "gli": 0.1146,
+          "mgrvi": -0.0665,
+          "vari": -0.0448,
+          "exg": 0.1644,
+          "tgi": 0.1234
+        },
+        "class_probabilities": {
+          "Healthy": 0.0,
+          "Leaf Blight": 0.2466,
+          "Rust": 0.0673,
+          "Leaf Spot": 0.0191,
+          "Powdery Mildew": 0.64,
+          "Pest Damage": 0.027
+        },
+        "bounding_boxes": []
+      },
+      "visualizations": {
+        "original_url": "/static/uploads/f4fae087_221.png",
+        "heatmap_url": "/static/outputs/f4fae087_heatmap.png",
+        "annotated_url": "/static/outputs/f4fae087_annotated.png"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Haveli, Maharashtra",
+    "current": {
+      "temperature": 34.1,
+      "humidity": 99,
+      "precipitation": 0.0,
+      "wind_speed": 7.0,
+      "cloud_cover": 100,
+      "description": "Overcast Clouds",
+      "icon": "04d"
+    },
+    "forecast": [
+      {
+        "date": "2026-04-17",
+        "temp_high": 36.0,
+        "temp_low": 29.0,
+        "humidity": 19,
+        "rain_probability": 10,
+        "wind_speed": 11.0,
+        "description": "Overcast Clouds"
+      },
+      {
+        "date": "2026-04-18",
+        "temp_high": 40.0,
+        "temp_low": 28.0,
+        "humidity": 21,
+        "rain_probability": 10,
+        "wind_speed": 12.6,
+        "description": "Broken Clouds"
+      },
+      {
+        "date": "2026-04-19",
+        "temp_high": 40.0,
+        "temp_low": 27.0,
+        "humidity": 20,
+        "rain_probability": 10,
+        "wind_speed": 10.9,
+        "description": "Scattered Clouds"
+      },
+      {
+        "date": "2026-04-20",
+        "temp_high": 39.0,
+        "temp_low": 27.0,
+        "humidity": 23,
+        "rain_probability": 10,
+        "wind_speed": 8.5,
+        "description": "Scattered Clouds"
+      },
+      {
+        "date": "2026-04-21",
+        "temp_high": 39.0,
+        "temp_low": 27.0,
+        "humidity": 33,
+        "rain_probability": 22,
+        "wind_speed": 14.8,
+        "description": "Light Rain"
+      }
+    ],
+    "is_fallback": false
+  },
+  "risk": {
+    "risk_score": 0.43,
+    "risk_level_current": "Medium",
+    "risk_level_next_day": "Low",
+    "risk_trend_3day": "Decreasing",
+    "rationale": "Moderate humidity (99%) with some rainfall expected. Temperature (34.1°C) is within the fungal growth range. Monitor closely over the next 48 hours.",
+    "contributing_factors": [
+      {
+        "factor": "Humidity",
+        "value": "99%",
+        "impact": "High",
+        "detail": "Very high humidity favors fungal growth"
+      },
+      {
+        "factor": "Temperature",
+        "value": "34.1°C",
+        "impact": "Medium",
+        "detail": "Moderate temperature — some pathogens active"
+      },
+      {
+        "factor": "Current Infection",
+        "value": "Low",
+        "impact": "Medium",
+        "detail": "Existing low severity infection is a disease source"
+      }
+    ],
+    "daily_forecast": [
+      {
+        "date": "2026-04-17",
+        "day_name": "Fri",
+        "risk_score": 0.15,
+        "risk_level": "Low",
+        "instruction": "✅ Favorable conditions. Good day for field work, spraying, or scouting.",
+        "weather_summary": "Overcast Clouds, 36°/29°",
+        "temp_high": 36.0,
+        "temp_low": 29.0,
+        "humidity": 19,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-18",
+        "day_name": "Sat",
+        "risk_score": 0.19,
+        "risk_level": "Low",
+        "instruction": "✅ Favorable conditions. Good day for field work, spraying, or scouting.",
+        "weather_summary": "Broken Clouds, 40°/28°",
+        "temp_high": 40.0,
+        "temp_low": 28.0,
+        "humidity": 21,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-19",
+        "day_name": "Sun",
+        "risk_score": 0.15,
+        "risk_level": "Low",
+        "instruction": "✅ Dry and clear. Low disease pressure — ideal for preventive maintenance.",
+        "weather_summary": "Scattered Clouds, 40°/27°",
+        "temp_high": 40.0,
+        "temp_low": 27.0,
+        "humidity": 20,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-20",
+        "day_name": "Mon",
+        "risk_score": 0.15,
+        "risk_level": "Low",
+        "instruction": "✅ Dry and clear. Low disease pressure — ideal for preventive maintenance.",
+        "weather_summary": "Scattered Clouds, 39°/27°",
+        "temp_high": 39.0,
+        "temp_low": 27.0,
+        "humidity": 23,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-21",
+        "day_name": "Tue",
+        "risk_score": 0.25,
+        "risk_level": "Low",
+        "instruction": "✅ Low risk. Continue routine monitoring. No immediate action required.",
+        "weather_summary": "Light Rain, 39°/27°",
+        "temp_high": 39.0,
+        "temp_low": 27.0,
+        "humidity": 33,
+        "rain_probability": 22
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "priority": 1,
+      "urgency": "MEDIUM",
+      "icon": "🔍",
+      "action": "Inspect the flagged areas within 48 hours.",
+      "detail": "Detected pattern suggests Powdery Mildew. Low infection now, but weather conditions may worsen it. Early inspection prevents spread."
+    },
+    {
+      "priority": 2,
+      "urgency": "LOW",
+      "icon": "🌡️",
+      "action": "Watch weather forecasts closely this week.",
+      "detail": "Rising humidity and rain probability could escalate the infection quickly."
+    }
+  ],
+  "report": {
+    "summary_text": "═══════════════════════════════════════════════════════\n         FIELD HEALTH SCAN REPORT\n═══════════════════════════════════════════════════════\n\nScan ID:            e5af3dc7-6315-418e\nDate & Time:        2026-04-17 10:19:35\nLocation:           18.493440231722055,74.0193697394681|Haveli, Maharashtra\nImage:              221.png\n\n───────────────────────────────────────────────────────\nDETECTION RESULTS\n───────────────────────────────────────────────────────\nCrop Status:        DISEASED\nDisease Type:       Powdery Mildew (suspected)\nConfidence:         64.0%\nSeverity:           LOW\nInfected Area:      10.0%\nAffected Zones:     1 distinct clusters detected\n\n───────────────────────────────────────────────────────\nWEATHER CONDITIONS\n───────────────────────────────────────────────────────\nTemperature:        34.1°C\nHumidity:           99%\nPrecipitation:      0.0 mm\nWind Speed:         7.0 km/h\nDescription:        Overcast Clouds\nTomorrow Rain:      10% probability\n\n───────────────────────────────────────────────────────\nDISEASE SPREAD RISK\n───────────────────────────────────────────────────────\nCurrent Risk:       MEDIUM\nNext-Day Risk:      LOW\n3-Day Trend:        DECREASING\nRisk Score:         43%\n\nRationale:          Moderate humidity (99%) with some rainfall expected. Temperature (34.1°C) is within the fungal growth range. Monitor closely over the next 48 hours.\n\n───────────────────────────────────────────────────────\nRECOMMENDATIONS\n───────────────────────────────────────────────────────\n🔍 1.  Inspect the flagged areas within 48 hours.\n🌡️ 2.  Watch weather forecasts closely this week.\n\n═══════════════════════════════════════════════════════\nGenerated by CropGuard AI v1.0.0 on 2026-04-17\n═══════════════════════════════════════════════════════",
+    "scan_id": "e5af3dc7-6315-418e-92d6-baf00896a8c5"
+  }
+}

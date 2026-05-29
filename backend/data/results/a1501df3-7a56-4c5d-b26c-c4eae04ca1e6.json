@@ -1,0 +1,127 @@
+{
+  "scan_id": "a1501df3-7a56-4c5d-b26c-c4eae04ca1e6",
+  "status": "complete",
+  "processing_time_ms": 1021,
+  "location": "New Delhi",
+  "results": [
+    {
+      "image_id": "74fa4748",
+      "original_filename": "sample_severe.jpg",
+      "detection": {
+        "label": "Diseased",
+        "disease_type": "Leaf Blight",
+        "confidence": 0.98,
+        "severity": "Low",
+        "infection_ratio": 0.092,
+        "infected_zones": 1,
+        "bounding_boxes": []
+      },
+      "visualizations": {
+        "original_url": "/static/uploads/74fa4748_sample_severe.jpg",
+        "heatmap_url": "/static/outputs/74fa4748_heatmap.png",
+        "annotated_url": "/static/outputs/74fa4748_annotated.png"
+      }
+    }
+  ],
+  "weather": {
+    "location": "New Delhi",
+    "current": {
+      "temperature": 28.5,
+      "humidity": 72,
+      "precipitation": 0.0,
+      "wind_speed": 12.3,
+      "cloud_cover": 45,
+      "description": "Partly Cloudy",
+      "icon": "partly_cloudy"
+    },
+    "forecast": [
+      {
+        "date": "2026-04-17",
+        "temp_high": 32.0,
+        "temp_low": 22.0,
+        "humidity": 78,
+        "rain_probability": 65,
+        "wind_speed": 15.0,
+        "description": "Rain likely"
+      },
+      {
+        "date": "2026-04-18",
+        "temp_high": 30.0,
+        "temp_low": 21.0,
+        "humidity": 80,
+        "rain_probability": 70,
+        "wind_speed": 10.0,
+        "description": "Thunderstorms"
+      },
+      {
+        "date": "2026-04-19",
+        "temp_high": 29.0,
+        "temp_low": 20.0,
+        "humidity": 65,
+        "rain_probability": 30,
+        "wind_speed": 8.0,
+        "description": "Partly Cloudy"
+      }
+    ],
+    "is_fallback": true
+  },
+  "risk": {
+    "risk_score": 0.6,
+    "risk_level_current": "Medium",
+    "risk_level_next_day": "High",
+    "risk_trend_3day": "Increasing",
+    "rationale": "Moderate humidity (72%) with some rainfall expected. Temperature (28.5°C) is within the fungal growth range. Monitor closely over the next 48 hours.",
+    "contributing_factors": [
+      {
+        "factor": "Humidity",
+        "value": "72%",
+        "impact": "Medium",
+        "detail": "Elevated humidity increases disease risk"
+      },
+      {
+        "factor": "Temperature",
+        "value": "28.5°C",
+        "impact": "High",
+        "detail": "Optimal temperature range for fungal pathogens"
+      },
+      {
+        "factor": "Rainfall",
+        "value": "0.0mm / 65% probability",
+        "impact": "Medium",
+        "detail": "Some rainfall expected — increases moisture risk"
+      },
+      {
+        "factor": "Wind",
+        "value": "12.3 km/h",
+        "impact": "Medium",
+        "detail": "Moderate winds may assist spore dispersal"
+      },
+      {
+        "factor": "Current Infection",
+        "value": "Low",
+        "impact": "Medium",
+        "detail": "Existing low severity infection is a disease source"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "priority": 1,
+      "urgency": "MEDIUM",
+      "icon": "🔍",
+      "action": "Inspect the flagged areas within 48 hours.",
+      "detail": "Detected pattern suggests Leaf Blight. Low infection now, but weather conditions may worsen it. Early inspection prevents spread."
+    },
+    {
+      "priority": 2,
+      "urgency": "LOW",
+      "icon": "🌡️",
+      "action": "Watch weather forecasts closely this week.",
+      "detail": "Rising humidity and rain probability could escalate the infection quickly."
+    }
+  ],
+  "report": {
+    "summary_text": "═══════════════════════════════════════════════════════\n         FIELD HEALTH SCAN REPORT\n═══════════════════════════════════════════════════════\n\nScan ID:            a1501df3-7a56-4c5d\nDate & Time:        2026-04-16 11:38:43\nLocation:           New Delhi\nImage:              sample_severe.jpg\n\n───────────────────────────────────────────────────────\nDETECTION RESULTS\n───────────────────────────────────────────────────────\nCrop Status:        DISEASED\nDisease Type:       Leaf Blight (suspected)\nConfidence:         98.0%\nSeverity:           LOW\nInfected Area:      9.2%\nAffected Zones:     1 distinct clusters detected\n\n───────────────────────────────────────────────────────\nWEATHER CONDITIONS\n───────────────────────────────────────────────────────\nTemperature:        28.5°C\nHumidity:           72%\nPrecipitation:      0.0 mm\nWind Speed:         12.3 km/h\nDescription:        Partly Cloudy\nTomorrow Rain:      65% probability\n\n───────────────────────────────────────────────────────\nDISEASE SPREAD RISK\n───────────────────────────────────────────────────────\nCurrent Risk:       MEDIUM\nNext-Day Risk:      HIGH\n3-Day Trend:        INCREASING\nRisk Score:         60%\n\nRationale:          Moderate humidity (72%) with some rainfall expected. Temperature (28.5°C) is within the fungal growth range. Monitor closely over the next 48 hours.\n\n───────────────────────────────────────────────────────\nRECOMMENDATIONS\n───────────────────────────────────────────────────────\n🔍 1.  Inspect the flagged areas within 48 hours.\n🌡️ 2.  Watch weather forecasts closely this week.\n\n═══════════════════════════════════════════════════════\nGenerated by CropGuard AI v1.0.0 on 2026-04-16\n═══════════════════════════════════════════════════════",
+    "scan_id": "a1501df3-7a56-4c5d-b26c-c4eae04ca1e6"
+  }
+}

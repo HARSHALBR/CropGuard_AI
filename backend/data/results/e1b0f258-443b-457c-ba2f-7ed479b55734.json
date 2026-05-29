@@ -1,0 +1,206 @@
+{
+  "scan_id": "e1b0f258-443b-457c-ba2f-7ed479b55734",
+  "status": "complete",
+  "processing_time_ms": 1518,
+  "location": "18.493442425723135,74.01934848243063|Haveli, Maharashtra",
+  "results": [
+    {
+      "image_id": "4222e1ea",
+      "original_filename": "download.jpg",
+      "detection": {
+        "label": "Diseased",
+        "disease_type": "Powdery Mildew",
+        "confidence": 0.947,
+        "severity": "Medium",
+        "infection_ratio": 0.254,
+        "infected_zones": 2,
+        "vegetation_index": 0.221,
+        "vegetation_indices": {
+          "vndvi": 0.0393,
+          "gli": 0.221,
+          "mgrvi": 0.0662,
+          "vari": 334.635,
+          "exg": 0.3349,
+          "tgi": 0.2326
+        },
+        "class_probabilities": {
+          "Healthy": 0.0,
+          "Leaf Blight": 0.0,
+          "Rust": 0.0008,
+          "Leaf Spot": 0.0517,
+          "Powdery Mildew": 0.9472,
+          "Pest Damage": 0.0002
+        },
+        "bounding_boxes": []
+      },
+      "visualizations": {
+        "original_url": "/static/uploads/4222e1ea_download.jpg",
+        "heatmap_url": "/static/outputs/4222e1ea_heatmap.png",
+        "annotated_url": "/static/outputs/4222e1ea_annotated.png"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Haveli, Maharashtra",
+    "current": {
+      "temperature": 35.3,
+      "humidity": 14,
+      "precipitation": 0.0,
+      "wind_speed": 8.9,
+      "cloud_cover": 100,
+      "description": "Overcast Clouds",
+      "icon": "04d"
+    },
+    "forecast": [
+      {
+        "date": "2026-04-17",
+        "temp_high": 37.0,
+        "temp_low": 29.0,
+        "humidity": 20,
+        "rain_probability": 10,
+        "wind_speed": 13.6,
+        "description": "Overcast Clouds"
+      },
+      {
+        "date": "2026-04-18",
+        "temp_high": 40.0,
+        "temp_low": 28.0,
+        "humidity": 22,
+        "rain_probability": 10,
+        "wind_speed": 13.0,
+        "description": "Broken Clouds"
+      },
+      {
+        "date": "2026-04-19",
+        "temp_high": 40.0,
+        "temp_low": 27.0,
+        "humidity": 20,
+        "rain_probability": 10,
+        "wind_speed": 10.9,
+        "description": "Scattered Clouds"
+      },
+      {
+        "date": "2026-04-20",
+        "temp_high": 39.0,
+        "temp_low": 27.0,
+        "humidity": 23,
+        "rain_probability": 10,
+        "wind_speed": 8.5,
+        "description": "Scattered Clouds"
+      },
+      {
+        "date": "2026-04-21",
+        "temp_high": 39.0,
+        "temp_low": 27.0,
+        "humidity": 33,
+        "rain_probability": 22,
+        "wind_speed": 14.8,
+        "description": "Light Rain"
+      }
+    ],
+    "is_fallback": false
+  },
+  "risk": {
+    "risk_score": 0.15,
+    "risk_level_current": "Low",
+    "risk_level_next_day": "Low",
+    "risk_trend_3day": "Stable",
+    "rationale": "Dry conditions with humidity at 14% and low rainfall probability. Current temperatures (35.3°C) reduce pathogen activity. Risk of disease spread is low.",
+    "contributing_factors": [
+      {
+        "factor": "Temperature",
+        "value": "35.3°C",
+        "impact": "Low",
+        "detail": "Temperature outside typical pathogen range"
+      },
+      {
+        "factor": "Current Infection",
+        "value": "Medium",
+        "impact": "High",
+        "detail": "Existing medium severity infection is a disease source"
+      }
+    ],
+    "daily_forecast": [
+      {
+        "date": "2026-04-17",
+        "day_name": "Fri",
+        "risk_score": 0.23,
+        "risk_level": "Low",
+        "instruction": "✅ Favorable conditions. Good day for field work, spraying, or scouting.",
+        "weather_summary": "Overcast Clouds, 37°/29°",
+        "temp_high": 37.0,
+        "temp_low": 29.0,
+        "humidity": 20,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-18",
+        "day_name": "Sat",
+        "risk_score": 0.23,
+        "risk_level": "Low",
+        "instruction": "✅ Favorable conditions. Good day for field work, spraying, or scouting.",
+        "weather_summary": "Broken Clouds, 40°/28°",
+        "temp_high": 40.0,
+        "temp_low": 28.0,
+        "humidity": 22,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-19",
+        "day_name": "Sun",
+        "risk_score": 0.2,
+        "risk_level": "Low",
+        "instruction": "✅ Dry and clear. Low disease pressure — ideal for preventive maintenance.",
+        "weather_summary": "Scattered Clouds, 40°/27°",
+        "temp_high": 40.0,
+        "temp_low": 27.0,
+        "humidity": 20,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-20",
+        "day_name": "Mon",
+        "risk_score": 0.2,
+        "risk_level": "Low",
+        "instruction": "✅ Dry and clear. Low disease pressure — ideal for preventive maintenance.",
+        "weather_summary": "Scattered Clouds, 39°/27°",
+        "temp_high": 39.0,
+        "temp_low": 27.0,
+        "humidity": 23,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-21",
+        "day_name": "Tue",
+        "risk_score": 0.29,
+        "risk_level": "Low",
+        "instruction": "✅ Low risk. Continue routine monitoring. No immediate action required.",
+        "weather_summary": "Light Rain, 39°/27°",
+        "temp_high": 39.0,
+        "temp_low": 27.0,
+        "humidity": 33,
+        "rain_probability": 22
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "priority": 1,
+      "urgency": "MEDIUM",
+      "icon": "🔍",
+      "action": "Inspect the flagged zones within 3 days.",
+      "detail": "Detected pattern suggests Powdery Mildew. Medium infection detected. Favorable weather gives you time, but don't delay too long."
+    },
+    {
+      "priority": 2,
+      "urgency": "LOW",
+      "icon": "📸",
+      "action": "Schedule a follow-up drone scan in 3-5 days.",
+      "detail": "Track whether the infection is spreading or stabilizing."
+    }
+  ],
+  "report": {
+    "summary_text": "═══════════════════════════════════════════════════════\n         FIELD HEALTH SCAN REPORT\n═══════════════════════════════════════════════════════\n\nScan ID:            e1b0f258-443b-457c\nDate & Time:        2026-04-17 11:54:32\nLocation:           18.493442425723135,74.01934848243063|Haveli, Maharashtra\nImage:              download.jpg\n\n───────────────────────────────────────────────────────\nDETECTION RESULTS\n───────────────────────────────────────────────────────\nCrop Status:        DISEASED\nDisease Type:       Powdery Mildew (suspected)\nConfidence:         94.7%\nSeverity:           MEDIUM\nInfected Area:      25.4%\nAffected Zones:     2 distinct clusters detected\n\n───────────────────────────────────────────────────────\nWEATHER CONDITIONS\n───────────────────────────────────────────────────────\nTemperature:        35.3°C\nHumidity:           14%\nPrecipitation:      0.0 mm\nWind Speed:         8.9 km/h\nDescription:        Overcast Clouds\nTomorrow Rain:      10% probability\n\n───────────────────────────────────────────────────────\nDISEASE SPREAD RISK\n───────────────────────────────────────────────────────\nCurrent Risk:       LOW\nNext-Day Risk:      LOW\n3-Day Trend:        STABLE\nRisk Score:         15%\n\nRationale:          Dry conditions with humidity at 14% and low rainfall probability. Current temperatures (35.3°C) reduce pathogen activity. Risk of disease spread is low.\n\n───────────────────────────────────────────────────────\nRECOMMENDATIONS\n───────────────────────────────────────────────────────\n🔍 1.  Inspect the flagged zones within 3 days.\n📸 2.  Schedule a follow-up drone scan in 3-5 days.\n\n═══════════════════════════════════════════════════════\nGenerated by CropGuard AI v1.0.0 on 2026-04-17\n═══════════════════════════════════════════════════════",
+    "scan_id": "e1b0f258-443b-457c-ba2f-7ed479b55734"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "scan_id": "2ca0c5b6-a186-4063-839f-5ad108c5416a",
+  "status": "complete",
+  "processing_time_ms": 15032,
+  "location": "18.47096,73.86461|Pune, Maharashtra",
+  "results": [
+    {
+      "image_id": "ee34c4c2",
+      "original_filename": "104.png",
+      "detection": {
+        "label": "Diseased",
+        "disease_type": "Powdery Mildew",
+        "confidence": 0.742,
+        "severity": "Medium",
+        "infection_ratio": 0.178,
+        "infected_zones": 1,
+        "vegetation_index": 0.077,
+        "vegetation_indices": {
+          "vndvi": -0.0541,
+          "gli": 0.0769,
+          "mgrvi": -0.1064,
+          "vari": -0.0742,
+          "exg": 0.1095,
+          "tgi": 0.0945
+        },
+        "class_probabilities": {
+          "Healthy": 0.0,
+          "Leaf Blight": 0.0414,
+          "Rust": 0.0563,
+          "Leaf Spot": 0.1168,
+          "Powdery Mildew": 0.7422,
+          "Pest Damage": 0.0433
+        },
+        "bounding_boxes": []
+      },
+      "visualizations": {
+        "original_url": "/static/uploads/ee34c4c2_104.png",
+        "heatmap_url": "/static/outputs/ee34c4c2_heatmap.png",
+        "annotated_url": "/static/outputs/ee34c4c2_annotated.png"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Pune, Maharashtra",
+    "current": {
+      "temperature": 28.6,
+      "humidity": 25,
+      "precipitation": 0.0,
+      "wind_speed": 9.5,
+      "cloud_cover": 0,
+      "description": "Clear Sky",
+      "icon": "01n"
+    },
+    "forecast": [
+      {
+        "date": "2026-04-16",
+        "temp_high": 29.0,
+        "temp_low": 29.0,
+        "humidity": 25,
+        "rain_probability": 10,
+        "wind_speed": 8.7,
+        "description": "Clear Sky"
+      },
+      {
+        "date": "2026-04-17",
+        "temp_high": 38.0,
+        "temp_low": 27.0,
+        "humidity": 22,
+        "rain_probability": 10,
+        "wind_speed": 8.6,
+        "description": "Overcast Clouds"
+      },
+      {
+        "date": "2026-04-18",
+        "temp_high": 39.0,
+        "temp_low": 26.0,
+        "humidity": 26,
+        "rain_probability": 10,
+        "wind_speed": 10.7,
+        "description": "Broken Clouds"
+      },
+      {
+        "date": "2026-04-19",
+        "temp_high": 38.0,
+        "temp_low": 26.0,
+        "humidity": 24,
+        "rain_probability": 10,
+        "wind_speed": 9.1,
+        "description": "Broken Clouds"
+      },
+      {
+        "date": "2026-04-20",
+        "temp_high": 38.0,
+        "temp_low": 26.0,
+        "humidity": 27,
+        "rain_probability": 22,
+        "wind_speed": 10.9,
+        "description": "Scattered Clouds"
+      }
+    ],
+    "is_fallback": false
+  },
+  "risk": {
+    "risk_score": 0.35,
+    "risk_level_current": "Medium",
+    "risk_level_next_day": "Low",
+    "risk_trend_3day": "Decreasing",
+    "rationale": "Moderate humidity (25%) with some rainfall expected. Temperature (28.6°C) is within the fungal growth range. Monitor closely over the next 48 hours.",
+    "contributing_factors": [
+      {
+        "factor": "Temperature",
+        "value": "28.6°C",
+        "impact": "High",
+        "detail": "Optimal temperature range for fungal pathogens"
+      },
+      {
+        "factor": "Current Infection",
+        "value": "Medium",
+        "impact": "High",
+        "detail": "Existing medium severity infection is a disease source"
+      }
+    ],
+    "daily_forecast": [
+      {
+        "date": "2026-04-16",
+        "day_name": "Thu",
+        "risk_score": 0.28,
+        "risk_level": "Low",
+        "instruction": "✅ Favorable conditions. Good day for field work, spraying, or scouting.",
+        "weather_summary": "Clear Sky, 29°/29°",
+        "temp_high": 29.0,
+        "temp_low": 29.0,
+        "humidity": 25,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-17",
+        "day_name": "Fri",
+        "risk_score": 0.2,
+        "risk_level": "Low",
+        "instruction": "✅ Favorable conditions. Good day for field work, spraying, or scouting.",
+        "weather_summary": "Overcast Clouds, 38°/27°",
+        "temp_high": 38.0,
+        "temp_low": 27.0,
+        "humidity": 22,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-18",
+        "day_name": "Sat",
+        "risk_score": 0.2,
+        "risk_level": "Low",
+        "instruction": "✅ Dry and clear. Low disease pressure — ideal for preventive maintenance.",
+        "weather_summary": "Broken Clouds, 39°/26°",
+        "temp_high": 39.0,
+        "temp_low": 26.0,
+        "humidity": 26,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-19",
+        "day_name": "Sun",
+        "risk_score": 0.2,
+        "risk_level": "Low",
+        "instruction": "✅ Dry and clear. Low disease pressure — ideal for preventive maintenance.",
+        "weather_summary": "Broken Clouds, 38°/26°",
+        "temp_high": 38.0,
+        "temp_low": 26.0,
+        "humidity": 24,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-20",
+        "day_name": "Mon",
+        "risk_score": 0.26,
+        "risk_level": "Low",
+        "instruction": "✅ Low risk. Continue routine monitoring. No immediate action required.",
+        "weather_summary": "Scattered Clouds, 38°/26°",
+        "temp_high": 38.0,
+        "temp_low": 26.0,
+        "humidity": 27,
+        "rain_probability": 22
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "priority": 1,
+      "urgency": "HIGH",
+      "icon": "⚠️",
+      "action": "Inspect the affected areas immediately. Consider preventive treatment.",
+      "detail": "Detected pattern suggests Powdery Mildew. Medium infection with worsening weather. This combination can lead to rapid escalation."
+    },
+    {
+      "priority": 2,
+      "urgency": "MEDIUM",
+      "icon": "👨‍🌾",
+      "action": "Contact an agronomist for treatment recommendations.",
+      "detail": "Professional guidance can help you choose the right treatment method and timing."
+    },
+    {
+      "priority": 3,
+      "urgency": "LOW",
+      "icon": "📸",
+      "action": "Schedule daily monitoring scans this week.",
+      "detail": "Frequent scans will help you track whether treatment is working."
+    }
+  ],
+  "report": {
+    "summary_text": "═══════════════════════════════════════════════════════\n         FIELD HEALTH SCAN REPORT\n═══════════════════════════════════════════════════════\n\nScan ID:            2ca0c5b6-a186-4063\nDate & Time:        2026-04-17 01:01:33\nLocation:           18.47096,73.86461|Pune, Maharashtra\nImage:              104.png\n\n───────────────────────────────────────────────────────\nDETECTION RESULTS\n───────────────────────────────────────────────────────\nCrop Status:        DISEASED\nDisease Type:       Powdery Mildew (suspected)\nConfidence:         74.2%\nSeverity:           MEDIUM\nInfected Area:      17.8%\nAffected Zones:     1 distinct clusters detected\n\n───────────────────────────────────────────────────────\nWEATHER CONDITIONS\n───────────────────────────────────────────────────────\nTemperature:        28.6°C\nHumidity:           25%\nPrecipitation:      0.0 mm\nWind Speed:         9.5 km/h\nDescription:        Clear Sky\nTomorrow Rain:      10% probability\n\n───────────────────────────────────────────────────────\nDISEASE SPREAD RISK\n───────────────────────────────────────────────────────\nCurrent Risk:       MEDIUM\nNext-Day Risk:      LOW\n3-Day Trend:        DECREASING\nRisk Score:         35%\n\nRationale:          Moderate humidity (25%) with some rainfall expected. Temperature (28.6°C) is within the fungal growth range. Monitor closely over the next 48 hours.\n\n───────────────────────────────────────────────────────\nRECOMMENDATIONS\n───────────────────────────────────────────────────────\n⚠️ 1. [HIGH] Inspect the affected areas immediately. Consider preventive treatment.\n👨‍🌾 2.  Contact an agronomist for treatment recommendations.\n📸 3.  Schedule daily monitoring scans this week.\n\n═══════════════════════════════════════════════════════\nGenerated by CropGuard AI v1.0.0 on 2026-04-17\n═══════════════════════════════════════════════════════",
+    "scan_id": "2ca0c5b6-a186-4063-839f-5ad108c5416a"
+  }
+}

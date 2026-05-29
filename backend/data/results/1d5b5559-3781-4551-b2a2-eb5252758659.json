@@ -1,0 +1,193 @@
+{
+  "scan_id": "1d5b5559-3781-4551-b2a2-eb5252758659",
+  "status": "complete",
+  "processing_time_ms": 14213,
+  "location": "18.469518,73.866261|Pune, Maharashtra",
+  "results": [
+    {
+      "image_id": "26e0f934",
+      "original_filename": "113.png",
+      "detection": {
+        "label": "Healthy",
+        "disease_type": null,
+        "confidence": 0.603,
+        "severity": "Healthy",
+        "infection_ratio": 0.0,
+        "infected_zones": 0,
+        "vegetation_index": -0.01,
+        "vegetation_indices": {
+          "vndvi": -0.2128,
+          "gli": -0.0096,
+          "mgrvi": -0.3955,
+          "vari": -0.258,
+          "exg": -0.0086,
+          "tgi": 0.0382
+        },
+        "class_probabilities": {
+          "Healthy": 0.0257,
+          "Leaf Blight": 0.1615,
+          "Rust": 0.2233,
+          "Leaf Spot": 0.0944,
+          "Powdery Mildew": 0.3966,
+          "Pest Damage": 0.0985
+        },
+        "bounding_boxes": []
+      },
+      "visualizations": {
+        "original_url": "/static/uploads/26e0f934_113.png",
+        "heatmap_url": "/static/outputs/26e0f934_heatmap.png",
+        "annotated_url": "/static/outputs/26e0f934_annotated.png"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Pune, Maharashtra",
+    "current": {
+      "temperature": 28.0,
+      "humidity": 24,
+      "precipitation": 0.0,
+      "wind_speed": 8.7,
+      "cloud_cover": 2,
+      "description": "Clear Sky",
+      "icon": "01n"
+    },
+    "forecast": [
+      {
+        "date": "2026-04-16",
+        "temp_high": 28.0,
+        "temp_low": 28.0,
+        "humidity": 24,
+        "rain_probability": 10,
+        "wind_speed": 8.7,
+        "description": "Clear Sky"
+      },
+      {
+        "date": "2026-04-17",
+        "temp_high": 38.0,
+        "temp_low": 27.0,
+        "humidity": 22,
+        "rain_probability": 10,
+        "wind_speed": 8.6,
+        "description": "Overcast Clouds"
+      },
+      {
+        "date": "2026-04-18",
+        "temp_high": 39.0,
+        "temp_low": 26.0,
+        "humidity": 26,
+        "rain_probability": 10,
+        "wind_speed": 10.7,
+        "description": "Broken Clouds"
+      },
+      {
+        "date": "2026-04-19",
+        "temp_high": 38.0,
+        "temp_low": 26.0,
+        "humidity": 24,
+        "rain_probability": 10,
+        "wind_speed": 9.1,
+        "description": "Broken Clouds"
+      },
+      {
+        "date": "2026-04-20",
+        "temp_high": 38.0,
+        "temp_low": 26.0,
+        "humidity": 27,
+        "rain_probability": 22,
+        "wind_speed": 10.9,
+        "description": "Scattered Clouds"
+      }
+    ],
+    "is_fallback": false
+  },
+  "risk": {
+    "risk_score": 0.2,
+    "risk_level_current": "Low",
+    "risk_level_next_day": "Low",
+    "risk_trend_3day": "Stable",
+    "rationale": "Dry conditions with humidity at 24% and low rainfall probability. Current temperatures (28.0°C) reduce pathogen activity. Risk of disease spread is low.",
+    "contributing_factors": [
+      {
+        "factor": "Temperature",
+        "value": "28.0°C",
+        "impact": "High",
+        "detail": "Optimal temperature range for fungal pathogens"
+      }
+    ],
+    "daily_forecast": [
+      {
+        "date": "2026-04-16",
+        "day_name": "Thu",
+        "risk_score": 0.18,
+        "risk_level": "Low",
+        "instruction": "✅ Favorable conditions. Good day for field work, spraying, or scouting.",
+        "weather_summary": "Clear Sky, 28°/28°",
+        "temp_high": 28.0,
+        "temp_low": 28.0,
+        "humidity": 24,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-17",
+        "day_name": "Fri",
+        "risk_score": 0.09,
+        "risk_level": "Low",
+        "instruction": "✅ Favorable conditions. Good day for field work, spraying, or scouting.",
+        "weather_summary": "Overcast Clouds, 38°/27°",
+        "temp_high": 38.0,
+        "temp_low": 27.0,
+        "humidity": 22,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-18",
+        "day_name": "Sat",
+        "risk_score": 0.09,
+        "risk_level": "Low",
+        "instruction": "✅ Dry and clear. Low disease pressure — ideal for preventive maintenance.",
+        "weather_summary": "Broken Clouds, 39°/26°",
+        "temp_high": 39.0,
+        "temp_low": 26.0,
+        "humidity": 26,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-19",
+        "day_name": "Sun",
+        "risk_score": 0.09,
+        "risk_level": "Low",
+        "instruction": "✅ Dry and clear. Low disease pressure — ideal for preventive maintenance.",
+        "weather_summary": "Broken Clouds, 38°/26°",
+        "temp_high": 38.0,
+        "temp_low": 26.0,
+        "humidity": 24,
+        "rain_probability": 10
+      },
+      {
+        "date": "2026-04-20",
+        "day_name": "Mon",
+        "risk_score": 0.15,
+        "risk_level": "Low",
+        "instruction": "✅ Low risk. Continue routine monitoring. No immediate action required.",
+        "weather_summary": "Scattered Clouds, 38°/26°",
+        "temp_high": 38.0,
+        "temp_low": 26.0,
+        "humidity": 27,
+        "rain_probability": 22
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "priority": 1,
+      "urgency": "LOW",
+      "icon": "✅",
+      "action": "No action needed. Your crop looks healthy!",
+      "detail": "Continue regular monitoring with periodic drone scans every 1-2 weeks."
+    }
+  ],
+  "report": {
+    "summary_text": "═══════════════════════════════════════════════════════\n         FIELD HEALTH SCAN REPORT\n═══════════════════════════════════════════════════════\n\nScan ID:            1d5b5559-3781-4551\nDate & Time:        2026-04-17 02:10:40\nLocation:           18.469518,73.866261|Pune, Maharashtra\nImage:              113.png\n\n───────────────────────────────────────────────────────\nDETECTION RESULTS\n───────────────────────────────────────────────────────\nCrop Status:        HEALTHY\nConfidence:         60.3%\nSeverity:           HEALTHY\nInfected Area:      0.0%\nAffected Zones:     0 distinct clusters detected\n\n───────────────────────────────────────────────────────\nWEATHER CONDITIONS\n───────────────────────────────────────────────────────\nTemperature:        28.0°C\nHumidity:           24%\nPrecipitation:      0.0 mm\nWind Speed:         8.7 km/h\nDescription:        Clear Sky\nTomorrow Rain:      10% probability\n\n───────────────────────────────────────────────────────\nDISEASE SPREAD RISK\n───────────────────────────────────────────────────────\nCurrent Risk:       LOW\nNext-Day Risk:      LOW\n3-Day Trend:        STABLE\nRisk Score:         20%\n\nRationale:          Dry conditions with humidity at 24% and low rainfall probability. Current temperatures (28.0°C) reduce pathogen activity. Risk of disease spread is low.\n\n───────────────────────────────────────────────────────\nRECOMMENDATIONS\n───────────────────────────────────────────────────────\n✅ 1.  No action needed. Your crop looks healthy!\n\n═══════════════════════════════════════════════════════\nGenerated by CropGuard AI v1.0.0 on 2026-04-17\n═══════════════════════════════════════════════════════",
+    "scan_id": "1d5b5559-3781-4551-b2a2-eb5252758659"
+  }
+}

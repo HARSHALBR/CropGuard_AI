@@ -1,0 +1,231 @@
+{
+  "scan_id": "51239c5c-0d3c-4346-95b1-09af8b818d97",
+  "status": "complete",
+  "processing_time_ms": 21093,
+  "location": "18.47096,73.86461|Pune, Maharashtra",
+  "results": [
+    {
+      "image_id": "bdd8c888",
+      "original_filename": "104.png",
+      "detection": {
+        "label": "Diseased",
+        "disease_type": "Powdery Mildew",
+        "confidence": 0.742,
+        "severity": "Medium",
+        "infection_ratio": 0.158,
+        "infected_zones": 2,
+        "vegetation_index": 0.077,
+        "vegetation_indices": {
+          "vndvi": -0.0541,
+          "gli": 0.0769,
+          "mgrvi": -0.1064,
+          "vari": -0.0742,
+          "exg": 0.1095,
+          "tgi": 0.0945
+        },
+        "class_probabilities": {
+          "Healthy": 0.0,
+          "Leaf Blight": 0.0414,
+          "Rust": 0.0563,
+          "Leaf Spot": 0.1168,
+          "Powdery Mildew": 0.7422,
+          "Pest Damage": 0.0433
+        },
+        "bounding_boxes": []
+      },
+      "visualizations": {
+        "original_url": "/static/uploads/bdd8c888_104.png",
+        "heatmap_url": "/static/outputs/bdd8c888_heatmap.png",
+        "annotated_url": "/static/outputs/bdd8c888_annotated.png"
+      }
+    }
+  ],
+  "weather": {
+    "location": "18.47096,73.86461|Pune, Maharashtra",
+    "current": {
+      "temperature": 28.5,
+      "humidity": 72,
+      "precipitation": 0.0,
+      "wind_speed": 12.3,
+      "cloud_cover": 45,
+      "description": "Partly Cloudy",
+      "icon": "partly_cloudy"
+    },
+    "forecast": [
+      {
+        "date": "2026-04-18",
+        "temp_high": 32.0,
+        "temp_low": 22.0,
+        "humidity": 78,
+        "rain_probability": 65,
+        "wind_speed": 15.0,
+        "description": "Rain likely"
+      },
+      {
+        "date": "2026-04-19",
+        "temp_high": 30.0,
+        "temp_low": 21.0,
+        "humidity": 80,
+        "rain_probability": 70,
+        "wind_speed": 10.0,
+        "description": "Thunderstorms"
+      },
+      {
+        "date": "2026-04-20",
+        "temp_high": 29.0,
+        "temp_low": 20.0,
+        "humidity": 65,
+        "rain_probability": 30,
+        "wind_speed": 8.0,
+        "description": "Partly Cloudy"
+      },
+      {
+        "date": "2026-04-21",
+        "temp_high": 31.0,
+        "temp_low": 21.0,
+        "humidity": 60,
+        "rain_probability": 20,
+        "wind_speed": 12.0,
+        "description": "Clear"
+      },
+      {
+        "date": "2026-04-22",
+        "temp_high": 33.0,
+        "temp_low": 23.0,
+        "humidity": 55,
+        "rain_probability": 15,
+        "wind_speed": 9.0,
+        "description": "Sunny"
+      }
+    ],
+    "is_fallback": true
+  },
+  "risk": {
+    "risk_score": 0.67,
+    "risk_level_current": "High",
+    "risk_level_next_day": "High",
+    "risk_trend_3day": "Increasing",
+    "rationale": "65% rain probability combined with warm temperatures (28.5°C) create ideal conditions for fungal disease spread. Current medium-severity infection detected — immediate attention recommended.",
+    "contributing_factors": [
+      {
+        "factor": "Humidity",
+        "value": "72%",
+        "impact": "Medium",
+        "detail": "Elevated humidity increases disease risk"
+      },
+      {
+        "factor": "Temperature",
+        "value": "28.5°C",
+        "impact": "High",
+        "detail": "Optimal temperature range for fungal pathogens"
+      },
+      {
+        "factor": "Rainfall",
+        "value": "0.0mm / 65% probability",
+        "impact": "Medium",
+        "detail": "Some rainfall expected — increases moisture risk"
+      },
+      {
+        "factor": "Wind",
+        "value": "12.3 km/h",
+        "impact": "Medium",
+        "detail": "Moderate winds may assist spore dispersal"
+      },
+      {
+        "factor": "Current Infection",
+        "value": "Medium",
+        "impact": "High",
+        "detail": "Existing medium severity infection is a disease source"
+      }
+    ],
+    "daily_forecast": [
+      {
+        "date": "2026-04-18",
+        "day_name": "Sat",
+        "risk_score": 0.62,
+        "risk_level": "High",
+        "instruction": "⚠️ Apply protective fungicide BEFORE rain (65% chance). Avoid field work during downpour.",
+        "weather_summary": "Rain likely, 32°/22°",
+        "temp_high": 32.0,
+        "temp_low": 22.0,
+        "humidity": 78,
+        "rain_probability": 65
+      },
+      {
+        "date": "2026-04-19",
+        "day_name": "Sun",
+        "risk_score": 0.59,
+        "risk_level": "Medium",
+        "instruction": "🔍 Rain possible (70%). Monitor field moisture. Delay irrigation if rain is expected.",
+        "weather_summary": "Thunderstorms, 30°/21°",
+        "temp_high": 30.0,
+        "temp_low": 21.0,
+        "humidity": 80,
+        "rain_probability": 70
+      },
+      {
+        "date": "2026-04-20",
+        "day_name": "Mon",
+        "risk_score": 0.4,
+        "risk_level": "Medium",
+        "instruction": "🔍 Warm conditions (24°C avg) favor pathogen activity. Schedule inspection within 48 hours.",
+        "weather_summary": "Partly Cloudy, 29°/20°",
+        "temp_high": 29.0,
+        "temp_low": 20.0,
+        "humidity": 65,
+        "rain_probability": 30
+      },
+      {
+        "date": "2026-04-21",
+        "day_name": "Tue",
+        "risk_score": 0.34,
+        "risk_level": "Medium",
+        "instruction": "🔍 Warm conditions (26°C avg) favor pathogen activity. Schedule inspection within 48 hours.",
+        "weather_summary": "Clear, 31°/21°",
+        "temp_high": 31.0,
+        "temp_low": 21.0,
+        "humidity": 60,
+        "rain_probability": 20
+      },
+      {
+        "date": "2026-04-22",
+        "day_name": "Wed",
+        "risk_score": 0.34,
+        "risk_level": "Medium",
+        "instruction": "🔍 Warm conditions (28°C avg) favor pathogen activity. Schedule inspection within 48 hours.",
+        "weather_summary": "Sunny, 33°/23°",
+        "temp_high": 33.0,
+        "temp_low": 23.0,
+        "humidity": 55,
+        "rain_probability": 15
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "priority": 1,
+      "urgency": "CRITICAL",
+      "icon": "🚨",
+      "action": "Begin treatment of the affected areas immediately.",
+      "detail": "Detected pattern suggests Powdery Mildew. Medium severity infection combined with high-risk weather creates urgent conditions. Delay increases crop loss significantly."
+    },
+    {
+      "priority": 2,
+      "urgency": "HIGH",
+      "icon": "📸",
+      "action": "Schedule a follow-up scan within 24 hours.",
+      "detail": "Rain is expected which may accelerate spread. Track changes daily."
+    },
+    {
+      "priority": 3,
+      "urgency": "MEDIUM",
+      "icon": "👨‍🌾",
+      "action": "Contact an agronomist for disease-specific treatment advice.",
+      "detail": "Professional assessment will confirm the diagnosis and guide targeted treatment."
+    }
+  ],
+  "report": {
+    "summary_text": "═══════════════════════════════════════════════════════\n         FIELD HEALTH SCAN REPORT\n═══════════════════════════════════════════════════════\n\nScan ID:            51239c5c-0d3c-4346\nDate & Time:        2026-04-17 01:42:01\nLocation:           18.47096,73.86461|Pune, Maharashtra\nImage:              104.png\n\n───────────────────────────────────────────────────────\nDETECTION RESULTS\n───────────────────────────────────────────────────────\nCrop Status:        DISEASED\nDisease Type:       Powdery Mildew (suspected)\nConfidence:         74.2%\nSeverity:           MEDIUM\nInfected Area:      15.8%\nAffected Zones:     2 distinct clusters detected\n\n───────────────────────────────────────────────────────\nWEATHER CONDITIONS\n───────────────────────────────────────────────────────\nTemperature:        28.5°C\nHumidity:           72%\nPrecipitation:      0.0 mm\nWind Speed:         12.3 km/h\nDescription:        Partly Cloudy\nTomorrow Rain:      65% probability\n\n───────────────────────────────────────────────────────\nDISEASE SPREAD RISK\n───────────────────────────────────────────────────────\nCurrent Risk:       HIGH\nNext-Day Risk:      HIGH\n3-Day Trend:        INCREASING\nRisk Score:         67%\n\nRationale:          65% rain probability combined with warm temperatures (28.5°C) create ideal conditions for fungal disease spread. Current medium-severity infection detected — immediate attention recommended.\n\n───────────────────────────────────────────────────────\nRECOMMENDATIONS\n───────────────────────────────────────────────────────\n🚨 1. [CRITICAL] Begin treatment of the affected areas immediately.\n📸 2. [HIGH] Schedule a follow-up scan within 24 hours.\n👨‍🌾 3.  Contact an agronomist for disease-specific treatment advice.\n\n═══════════════════════════════════════════════════════\nGenerated by CropGuard AI v1.0.0 on 2026-04-17\n═══════════════════════════════════════════════════════",
+    "scan_id": "51239c5c-0d3c-4346-95b1-09af8b818d97"
+  }
+}

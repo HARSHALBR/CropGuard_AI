@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# Data directories
+data/uploads/*
+data/outputs/*
+data/results/*
+data/reports/*
+!data/uploads/.gitkeep
+!data/outputs/.gitkeep
+!data/results/.gitkeep
+!data/reports/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (large)
+backend/models/*.pth
+backend/models/*.h5
+backend/models/*.onnx
+!backend/models/.gitkeep
+
+# Build
+frontend/dist/
